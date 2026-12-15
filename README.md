@@ -75,3 +75,4 @@ The Adobe Swatch Exchange writer was removed in 2.6.0. Palettes are unaffected, 
 Foundry Colorway 2 is a product of Foundry Tools. Adobe, Style Dictionary, and Windows are trademarks of their respective owners and are referenced only to describe export formats and platform support.
 
 <!-- m:4bc1078fee -->
+
